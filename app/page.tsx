@@ -158,3 +158,35 @@ export default function XYTRONLanding() {
     </div>
   )
 }
+export default function Home() {
+  return (
+    <main
+ 
+     style={{
+        background: "#0a0a0a",
+        color: "white",
+        minHeight: "100vh",
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+        flexDirection: "column",
+        fontFamily: "Arial",
+      }}
+    >
+      <h1
+        style={{
+          fontSize: "4rem",
+          background: "linear-gradient(90deg,#ff6600,#8b5cf6,#00ffff)",
+          WebkitBackgroundClip: "text",
+          color: "transparent",
+        }}
+      >
+        XYTRON
+      </h1>
+
+      <p style={{ color: "#999", marginTop: "20px" }}>
+        Tecnología • Gaming • RGB
+      </p>
+    </main>
+  );
+}
